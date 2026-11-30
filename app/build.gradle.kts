@@ -22,8 +22,8 @@ android {
         // Android 10+ (owner's choice, 2026-11-30; was Android 8.0).
         minSdk = 29
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.9.0"
+        versionCode = 2
+        versionName = "0.9.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
