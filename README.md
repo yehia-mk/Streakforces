@@ -20,7 +20,7 @@ No account, no ads, no internet. Everything stays on your phone.
 
 ## Download
 
-**[Download the latest version from Releases](../../releases/latest)** (the file ending in `.apk`).
+**[Download from Releases](../../releases)**: open the newest release and download the file ending in `.apk`.
 
 Requires **Android 10 or newer**.
 
