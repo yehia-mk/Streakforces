@@ -1,0 +1,5 @@
+# Keep the Unix launcher script runnable on macOS/Linux, and the Windows one in CRLF.
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Used before Compose draws (launch screen) and by the launcher icon. -->
+    <color name="window_background">#F4FBF8</color>
+    <color name="ic_launcher_background">#006A60</color>
+    <!-- The widget picker's preview (layout/widget_preview.xml); the real widget sets its colors in code. -->
+    <color name="widget_preview_background">#EFF5F2</color>
+    <color name="widget_preview_text">#161D1B</color>
+    <color name="widget_preview_text_soft">#3F4946</color>
+    <color name="widget_preview_accent">#00796B</color>
+</resources>

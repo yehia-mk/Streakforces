@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The not-done check button: a ring (tinted with the habit's color in code). A vector, because a
+    tinted outline-only <shape> gets filled in on some Android versions.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="34dp"
+    android:height="34dp"
+    android:viewportWidth="34"
+    android:viewportHeight="34">
+    <path
+        android:pathData="M17,1.75A15.25,15.25 0,1 1,17 32.25A15.25,15.25 0,1 1,17 1.75z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFFFF" />
+</vector>

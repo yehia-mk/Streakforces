@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Android's own time picker dialog (stable since Android 1.0; the Compose one is still
+        experimental). These match it to the app's teal colors in light and dark mode.
+    -->
+    <style name="TimePickerLight" parent="android:Theme.Material.Light.Dialog">
+        <item name="android:colorAccent">#006A60</item>
+    </style>
+    <style name="TimePickerDark" parent="android:Theme.Material.Dialog">
+        <item name="android:colorAccent">#82D5C8</item>
+    </style>
+</resources>

@@ -1,0 +1,27 @@
+# Android Studio / IntelliJ
+/.idea/
+*.iml
+
+# Gradle and build output
+.gradle/
+build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# Machine-specific
+/local.properties
+
+# Release signing (Google Play upload key): never commit these
+/keystore.properties
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Private project notes (kept on the owner's computer, not published)
+/CLAUDE.md
+/PROGRESS.md

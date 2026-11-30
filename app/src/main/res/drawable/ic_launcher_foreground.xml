@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Launcher icon (M8): a flame (the streak) with a check mark inside (done today), drawn as white
+    lines on the teal background. Everything stays inside the 66dp safe circle, so no launcher
+    mask cuts it. Plain lines also work as the one-color "themed icon" on Android 13+.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M57,27 C59,39 70,46 70,61 C70,72 62,80 54,80 C46,80 38,72 38,61 C38,52 44,47 47,41 C48,46 50,48 52,49 C52,40 54,33 57,27 Z"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M47,63 L52,68 L61,58"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF" />
+</vector>
